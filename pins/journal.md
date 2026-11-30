@@ -1,0 +1,5 @@
+# Journal des épingles Pinterest (@leskitsinsta)
+
+| Date | Produit | Titre | Image | Lien de l'épingle |
+|---|---|---|---|---|
+| 2026-11-30 | Kit de Noël familial (4,90 €) | Kit de Noël familial à imprimer ce soir : PDF pour une soirée en famille | pins/08-noel-a-imprimer-ce-soir.jpg | (en cours) |
