@@ -3,3 +3,4 @@
 | Date | Produit | Titre | Image | Lien de l'épingle |
 |---|---|---|---|---|
 | 2026-11-30 | Kit de Noël familial (4,90 €) | Kit de Noël familial à imprimer ce soir : PDF pour une soirée en famille | pins/08-noel-a-imprimer-ce-soir.jpg | https://www.pinterest.com/pin/259449628557649675/ |
+| 2026-12-01 | Le Kit du Mois (9 €/mois) | Je poste quoi aujourd'hui ? Idées de posts Instagram prêtes pour indépendants | pins/09-kit-du-mois-chaque-matin.jpg | (en cours) |
