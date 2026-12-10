@@ -10,4 +10,6 @@
 | 2026-12-05 | Pack Insta Photographe (17 €) | Reels Instagram sans te montrer : 10 idées pour photographes + 30 légendes prêtes | pins/13-photographe-reels-sans-visage.jpg | https://www.pinterest.com/pin/259449628557897427/ |
 | 2026-12-06 | Bingo de Noël (gratuit) | Bingo de Noël gratuit à imprimer : 3 façons de jouer en famille pendant les fêtes | pins/14-bingo-noel-3-facons-de-jouer.jpg | https://www.pinterest.com/pin/259449628557957869/ |
 | 2026-12-07 | Aperçu gratuit janvier du Kit du Mois | Post de vœux Instagram 2027 déjà écrit : janvier gratuit à copier pour indépendants | pins/15-janvier-voeux-avant-les-fetes.jpg | https://www.pinterest.com/pin/259449628558016282/ |
+| 2026-12-08 (rattrapage le 10) | Bingo de Noël (gratuit) | Bingo de Noël gratuit à imprimer : le jeu du repas de Noël en famille | pins/17-bingo-noel-repas-famille.jpg | https://www.pinterest.com/pin/259449628558153750/ |
+| 2026-12-09 (rattrapage le 10) | Pack Insta Coiffeuse (14,90 €) | Quoi poster sur Instagram pour son salon de coiffure : une semaine d'idées | pins/18-coiffeuse-semaine-de-posts.jpg | https://www.pinterest.com/pin/259449628558153755/ |
 | 2026-12-10 | Kit de Noël familial (4,90 €) | Étiquettes cadeaux de Noël à imprimer et à découper, dans un kit familial de 8 pages | pins/16-noel-etiquettes-cadeaux.jpg | https://www.pinterest.com/pin/259449628558147501/ |
